@@ -5,3 +5,4 @@
 ^cran-comments\.md$
 ^\.git$
 ^\.github$
+^PUBLISH_STEPS\.md$
