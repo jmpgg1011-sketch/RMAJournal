@@ -1,0 +1,23 @@
+Package: RMAJournal
+Type: Package
+Title: Retail Marketing Analytics Practicals with R Code
+Version: 0.1.0
+Authors@R: person("RMA", "Journal", email = "jmpgg1011@gmail.com", role = c("aut", "cre"))
+Description: Ten practicals in retail marketing analytics, each with its aim,
+    objectives, step-by-step R code and interpretation. Topics are data
+    tabulation and summary, visualization, campaign experiments, hypothesis
+    testing and power analysis, customer lifetime value, cohort analysis,
+    social media analysis, market basket analysis, RFM segmentation and A/B
+    testing. Functions print a practical, return or save its R script, and
+    give the paths of the example datasets.
+License: MIT + file LICENSE
+URL: https://github.com/rmajournal-dev/RMAJournal
+BugReports: https://github.com/rmajournal-dev/RMAJournal/issues
+Encoding: UTF-8
+Language: en-GB
+Depends: R (>= 3.5.0)
+Imports: utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
