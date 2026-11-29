@@ -19,8 +19,8 @@ Start with \code{\link[=show_practicals]{show_practicals()}}, then \code{\link[=
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/rmajournal-dev/RMAJournal}
-  \item Report bugs at \url{https://github.com/rmajournal-dev/RMAJournal/issues}
+  \item \url{https://github.com/jmpgg1011-sketch/RMAJournal}
+  \item Report bugs at \url{https://github.com/jmpgg1011-sketch/RMAJournal/issues}
 }
 
 }

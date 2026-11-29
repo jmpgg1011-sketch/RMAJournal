@@ -4,17 +4,17 @@ The package is built and passes `R CMD check --as-cran` with 0 errors and 0 warn
 The ready-to-upload file is `RMAJournal_0.1.0.tar.gz` on your Desktop.
 
 ## 1. GitHub
-1. Make a GitHub account. Use the username **rmajournal-dev**, or pick another and replace `rmajournal-dev` in `DESCRIPTION` (the URL and BugReports lines) and in `README.md`.
+1. Make a GitHub account. Use the username **jmpgg1011-sketch**, or pick another and replace `jmpgg1011-sketch` in `DESCRIPTION` (the URL and BugReports lines) and in `README.md`.
 2. Make a new **public** repository called `RMAJournal`. Leave it empty: no README and no licence.
 3. In PowerShell, run:
 
        cd "$env:USERPROFILE\OneDrive\Desktop\RMAJournal"
-       git remote add origin https://github.com/rmajournal-dev/RMAJournal.git
+       git remote add origin https://github.com/jmpgg1011-sketch/RMAJournal.git
        git push -u origin main
 
 4. Anyone can now install it:
 
-       remotes::install_github("rmajournal-dev/RMAJournal")
+       remotes::install_github("jmpgg1011-sketch/RMAJournal")
 
 ## 2. CRAN
 1. Rebuild the package in RStudio: Build > Build Source Package.

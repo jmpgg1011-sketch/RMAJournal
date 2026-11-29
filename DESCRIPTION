@@ -11,8 +11,8 @@ Description: Ten practicals in retail marketing analytics, each with its aim,
     testing. Functions print a practical, return or save its R script, and
     give the paths of the example datasets.
 License: MIT + file LICENSE
-URL: https://github.com/rmajournal-dev/RMAJournal
-BugReports: https://github.com/rmajournal-dev/RMAJournal/issues
+URL: https://github.com/jmpgg1011-sketch/RMAJournal
+BugReports: https://github.com/jmpgg1011-sketch/RMAJournal/issues
 Encoding: UTF-8
 Language: en-GB
 Depends: R (>= 3.5.0)

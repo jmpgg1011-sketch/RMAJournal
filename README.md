@@ -7,7 +7,7 @@ Ten **Retail Marketing Analytics** practicals in R, each with its aim, step-by-s
 ```r
 # from GitHub (works now)
 install.packages("remotes")
-remotes::install_github("rmajournal-dev/RMAJournal")
+remotes::install_github("jmpgg1011-sketch/RMAJournal")
 
 # from CRAN (after it is accepted)
 install.packages("RMAJournal")
