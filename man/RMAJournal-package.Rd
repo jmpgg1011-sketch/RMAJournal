@@ -25,7 +25,7 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: RMA Journal \email{jmpgg1011@gmail.com}
+\strong{Maintainer}: Random Master \email{jmpgg1011@gmail.com}
 
 }
 \keyword{internal}

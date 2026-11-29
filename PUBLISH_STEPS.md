@@ -17,9 +17,8 @@ The ready-to-upload file is `RMAJournal_0.1.0.tar.gz` on your Desktop.
        remotes::install_github("rmajournal-dev/RMAJournal")
 
 ## 2. CRAN
-1. Before you submit, put a real person's first and last name in `Authors@R` in `DESCRIPTION`. CRAN rejects made-up maintainer names like "RMA Journal".
-2. Rebuild the package in RStudio: Build > Build Source Package.
-3. Go to https://cran.r-project.org/submit.html and upload `RMAJournal_0.1.0.tar.gz`. Paste the contents of `cran-comments.md` into the comments box.
-4. Open the email CRAN sends to **jmpgg1011@gmail.com** and click the confirm link.
-5. Wait for the review, which usually takes 2 to 10 days. Fix anything CRAN asks for and resubmit.
-6. After it is accepted, anyone can install it with `install.packages("RMAJournal")`.
+1. Rebuild the package in RStudio: Build > Build Source Package.
+2. Go to https://cran.r-project.org/submit.html and upload `RMAJournal_0.1.0.tar.gz`. Paste the contents of `cran-comments.md` into the comments box.
+3. Open the email CRAN sends to **jmpgg1011@gmail.com** and click the confirm link.
+4. Wait for the review, which usually takes 2 to 10 days. Fix anything CRAN asks for and resubmit.
+5. After it is accepted, anyone can install it with `install.packages("RMAJournal")`.
