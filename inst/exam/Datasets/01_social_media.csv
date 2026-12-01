@@ -1,0 +1,181 @@
+Post_ID,Platform,Text,Likes,Shares,Comments,Sentiment
+P001,Instagram,Very happy with my purchase,38,12,13,Positive
+P002,YouTube,The product is available in three colours,55,18,17,Neutral
+P003,Instagram,The store has launched a new collection,44,8,11,Neutral
+P004,YouTube,Very happy with my purchase,65,15,12,Positive
+P005,YouTube,Checking the available sizes,62,21,16,Neutral
+P006,YouTube,Loved the quality and packaging,58,18,16,Positive
+P007,YouTube,"Excellent product, will buy again",60,18,7,Positive
+P008,Instagram,The product exceeded expectations,50,13,8,Positive
+P009,Facebook,Delivery was very late,38,5,12,Negative
+P010,Facebook,"Excellent product, will buy again",37,13,13,Positive
+P011,Facebook,The store has launched a new collection,45,11,7,Neutral
+P012,YouTube,"Excellent product, will buy again",58,10,20,Positive
+P013,Instagram,Not worth the money,41,10,3,Negative
+P014,Facebook,The product exceeded expectations,36,10,16,Positive
+P015,YouTube,Not worth the money,56,12,19,Negative
+P016,Instagram,The item is listed on the website,46,14,10,Neutral
+P017,Facebook,Loved the quality and packaging,51,5,6,Positive
+P018,Facebook,The store has launched a new collection,45,11,13,Neutral
+P019,Facebook,Checking the available sizes,40,7,11,Neutral
+P020,YouTube,The store has launched a new collection,54,16,25,Neutral
+P021,Facebook,Very happy with my purchase,27,7,17,Positive
+P022,Facebook,The store has launched a new collection,42,13,13,Neutral
+P023,Facebook,Loved the quality and packaging,31,12,13,Positive
+P024,YouTube,Great value for money,51,17,17,Positive
+P025,Instagram,The store has launched a new collection,55,10,10,Neutral
+P026,YouTube,Very happy with my purchase,61,17,12,Positive
+P027,Facebook,Fast delivery and beautiful design,45,6,11,Positive
+P028,Instagram,The product is available in three colours,46,10,8,Neutral
+P029,YouTube,Customer support was unhelpful,55,16,10,Negative
+P030,Facebook,Disappointed with the size,35,5,12,Negative
+P031,Facebook,Customer support was unhelpful,32,9,12,Negative
+P032,Facebook,Customer support was unhelpful,35,14,10,Negative
+P033,YouTube,Product arrived damaged,56,21,15,Negative
+P034,Facebook,"Excellent product, will buy again",33,15,14,Positive
+P035,Instagram,The product exceeded expectations,35,12,4,Positive
+P036,YouTube,The store has launched a new collection,56,17,6,Neutral
+P037,Facebook,Great value for money,42,7,11,Positive
+P038,Facebook,Product arrived damaged,41,12,14,Negative
+P039,YouTube,Product arrived damaged,59,22,20,Negative
+P040,Facebook,Poor quality for the price,38,9,17,Negative
+P041,Facebook,Loved the quality and packaging,44,11,11,Positive
+P042,Facebook,Disappointed with the size,29,13,13,Negative
+P043,Facebook,Great value for money,33,12,11,Positive
+P044,Facebook,Checking the available sizes,35,9,8,Neutral
+P045,Instagram,Product arrived damaged,45,8,6,Negative
+P046,Facebook,The product exceeded expectations,34,11,14,Positive
+P047,Facebook,Loved the quality and packaging,37,11,9,Positive
+P048,Instagram,Very happy with my purchase,47,9,4,Positive
+P049,YouTube,The product is available in three colours,65,21,17,Neutral
+P050,YouTube,Received the order yesterday,61,19,14,Neutral
+P051,Instagram,Disappointed with the size,52,9,5,Negative
+P052,Facebook,Customer support was unhelpful,46,6,9,Negative
+P053,Facebook,"Excellent product, will buy again",33,10,11,Positive
+P054,YouTube,Product arrived damaged,52,14,9,Negative
+P055,YouTube,Delivery was very late,64,21,9,Negative
+P056,YouTube,Very happy with my purchase,62,18,10,Positive
+P057,Instagram,Package contains two items,49,11,11,Neutral
+P058,YouTube,Fast delivery and beautiful design,60,28,15,Positive
+P059,YouTube,Great value for money,50,18,17,Positive
+P060,YouTube,Fast delivery and beautiful design,67,16,13,Positive
+P061,Facebook,The store has launched a new collection,31,5,14,Neutral
+P062,Instagram,Loved the quality and packaging,39,13,13,Positive
+P063,Facebook,The product is available in three colours,28,11,6,Neutral
+P064,Facebook,Poor quality for the price,36,8,6,Negative
+P065,Instagram,"Excellent product, will buy again",53,16,11,Positive
+P066,YouTube,"Excellent product, will buy again",75,28,16,Positive
+P067,Instagram,Fast delivery and beautiful design,39,5,6,Positive
+P068,YouTube,Delivery was very late,50,15,14,Negative
+P069,Instagram,Delivery was very late,37,15,10,Negative
+P070,Facebook,Product arrived damaged,37,11,14,Negative
+P071,YouTube,The product exceeded expectations,44,17,18,Positive
+P072,Instagram,Poor quality for the price,42,18,6,Negative
+P073,Instagram,Delivery was very late,39,18,15,Negative
+P074,Instagram,Poor quality for the price,40,20,7,Negative
+P075,Facebook,Package contains two items,25,8,14,Neutral
+P076,Instagram,The product exceeded expectations,46,16,13,Positive
+P077,Instagram,Very happy with my purchase,60,10,6,Positive
+P078,Instagram,The store has launched a new collection,56,12,16,Neutral
+P079,Instagram,Great value for money,37,10,9,Positive
+P080,Facebook,Very happy with my purchase,35,12,15,Positive
+P081,Facebook,Checking the available sizes,24,14,11,Neutral
+P082,Facebook,Great value for money,49,11,9,Positive
+P083,Facebook,Fast delivery and beautiful design,39,11,15,Positive
+P084,Facebook,"Excellent product, will buy again",31,4,11,Positive
+P085,YouTube,Loved the quality and packaging,57,15,18,Positive
+P086,YouTube,The item is listed on the website,67,13,13,Neutral
+P087,Instagram,Received the order yesterday,51,9,7,Neutral
+P088,Instagram,Checking the available sizes,60,11,3,Neutral
+P089,YouTube,Very happy with my purchase,63,19,7,Positive
+P090,YouTube,Loved the quality and packaging,64,18,19,Positive
+P091,Facebook,The item is listed on the website,34,9,9,Neutral
+P092,YouTube,Disappointed with the size,63,12,18,Negative
+P093,Instagram,The product exceeded expectations,51,6,6,Positive
+P094,Facebook,Disappointed with the size,40,10,14,Negative
+P095,YouTube,"Excellent product, will buy again",53,16,15,Positive
+P096,YouTube,Very happy with my purchase,62,23,17,Positive
+P097,Instagram,"Excellent product, will buy again",51,20,7,Positive
+P098,Instagram,Received the order yesterday,39,11,11,Neutral
+P099,Instagram,Not worth the money,42,11,12,Negative
+P100,YouTube,Package contains two items,57,28,14,Neutral
+P101,YouTube,"Excellent product, will buy again",55,17,12,Positive
+P102,Facebook,Poor quality for the price,40,2,11,Negative
+P103,Facebook,Received the order yesterday,45,8,14,Neutral
+P104,Facebook,Loved the quality and packaging,36,19,9,Positive
+P105,Facebook,The item is listed on the website,44,11,8,Neutral
+P106,Facebook,The product is available in three colours,48,6,14,Neutral
+P107,Instagram,"Excellent product, will buy again",40,15,7,Positive
+P108,Instagram,Very happy with my purchase,49,11,7,Positive
+P109,YouTube,The item is listed on the website,53,14,17,Neutral
+P110,Facebook,The store has launched a new collection,31,6,13,Neutral
+P111,YouTube,Disappointed with the size,74,19,20,Negative
+P112,Instagram,The item is listed on the website,46,5,14,Neutral
+P113,YouTube,Fast delivery and beautiful design,46,19,19,Positive
+P114,Facebook,The product is available in three colours,41,5,10,Neutral
+P115,YouTube,Very happy with my purchase,44,19,12,Positive
+P116,YouTube,The item is listed on the website,57,15,13,Neutral
+P117,Facebook,"Excellent product, will buy again",25,13,15,Positive
+P118,Instagram,Product arrived damaged,48,7,10,Negative
+P119,Instagram,"Excellent product, will buy again",49,18,11,Positive
+P120,Facebook,Poor quality for the price,36,10,16,Negative
+P121,Facebook,Not worth the money,39,10,9,Negative
+P122,YouTube,The store has launched a new collection,59,20,11,Neutral
+P123,Facebook,Loved the quality and packaging,31,3,6,Positive
+P124,YouTube,Received the order yesterday,61,23,17,Neutral
+P125,YouTube,Loved the quality and packaging,67,11,10,Positive
+P126,Instagram,Disappointed with the size,43,13,8,Negative
+P127,YouTube,The item is listed on the website,67,15,8,Neutral
+P128,Instagram,Great value for money,44,14,8,Positive
+P129,Facebook,Fast delivery and beautiful design,23,5,16,Positive
+P130,Instagram,Package contains two items,41,15,8,Neutral
+P131,Instagram,Received the order yesterday,51,9,11,Neutral
+P132,YouTube,The product exceeded expectations,66,14,17,Positive
+P133,YouTube,Product arrived damaged,68,16,17,Negative
+P134,Facebook,Received the order yesterday,33,9,10,Neutral
+P135,Instagram,Very happy with my purchase,41,6,8,Positive
+P136,Facebook,"Excellent product, will buy again",40,13,13,Positive
+P137,Instagram,The store has launched a new collection,49,10,15,Neutral
+P138,Instagram,The store has launched a new collection,57,13,12,Neutral
+P139,Instagram,Disappointed with the size,62,14,5,Negative
+P140,Facebook,Very happy with my purchase,25,9,11,Positive
+P141,YouTube,The product exceeded expectations,50,16,12,Positive
+P142,Instagram,Delivery was very late,39,15,10,Negative
+P143,Facebook,Great value for money,44,7,9,Positive
+P144,YouTube,Great value for money,63,15,14,Positive
+P145,YouTube,Checking the available sizes,73,17,12,Neutral
+P146,YouTube,Received the order yesterday,71,12,20,Neutral
+P147,YouTube,The item is listed on the website,53,19,17,Neutral
+P148,Instagram,Fast delivery and beautiful design,50,12,6,Positive
+P149,YouTube,Fast delivery and beautiful design,59,14,13,Positive
+P150,YouTube,Delivery was very late,43,18,20,Negative
+P151,Instagram,Delivery was very late,55,17,4,Negative
+P152,Facebook,The item is listed on the website,33,2,13,Neutral
+P153,YouTube,Poor quality for the price,75,17,14,Negative
+P154,YouTube,"Excellent product, will buy again",57,17,16,Positive
+P155,Facebook,Not worth the money,39,13,18,Negative
+P156,Instagram,Poor quality for the price,47,9,7,Negative
+P157,Instagram,Customer support was unhelpful,53,11,8,Negative
+P158,YouTube,Loved the quality and packaging,60,16,19,Positive
+P159,Facebook,Very happy with my purchase,36,6,5,Positive
+P160,YouTube,Disappointed with the size,75,17,11,Negative
+P161,Instagram,The product exceeded expectations,42,10,12,Positive
+P162,Facebook,"Excellent product, will buy again",36,7,12,Positive
+P163,Facebook,Very happy with my purchase,32,7,8,Positive
+P164,YouTube,Received the order yesterday,52,15,12,Neutral
+P165,Facebook,"Excellent product, will buy again",34,7,14,Positive
+P166,Facebook,Fast delivery and beautiful design,26,5,7,Positive
+P167,Instagram,Package contains two items,42,14,7,Neutral
+P168,Instagram,Package contains two items,41,14,10,Neutral
+P169,Facebook,The item is listed on the website,39,12,6,Neutral
+P170,YouTube,Very happy with my purchase,59,11,24,Positive
+P171,Instagram,Very happy with my purchase,50,17,13,Positive
+P172,Instagram,Loved the quality and packaging,47,18,7,Positive
+P173,YouTube,Customer support was unhelpful,69,13,7,Negative
+P174,YouTube,Not worth the money,67,19,12,Negative
+P175,Instagram,Great value for money,40,17,4,Positive
+P176,YouTube,Very happy with my purchase,56,23,19,Positive
+P177,Instagram,"Excellent product, will buy again",40,8,10,Positive
+P178,Facebook,The product exceeded expectations,33,10,13,Positive
+P179,Instagram,Very happy with my purchase,43,10,7,Positive
+P180,Facebook,Not worth the money,35,12,11,Negative

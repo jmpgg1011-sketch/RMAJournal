@@ -39,4 +39,16 @@ help(package = "RMAJournal")
 | 9 | Customer Segmentation Using RFM Analysis |
 | 10 | A/B Testing for Marketing Campaigns |
 
+## Practical exam guide (8 solved questions, easy code)
+
+```r
+exam_pdf()                  # open the PDF: code, output and answer for every task
+exam_code()                 # list the 8 exam questions
+exam_code(3)                # short R code of Q3 (Apriori)
+exam_code(3, save = ".")    # save it as an .R file
+setwd(exam_data())          # go to the exam datasets, then run the code
+```
+
+Direct PDF link: [RMA_Practical_Exam_EASY.pdf](inst/exam/RMA_Practical_Exam_EASY.pdf)
+
 The practical scripts use packages such as ggplot2, dplyr, readxl, caret, arules and recommenderlab. Each script installs what it needs at the top.

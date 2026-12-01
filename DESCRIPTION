@@ -1,7 +1,7 @@
 Package: RMAJournal
 Type: Package
 Title: Retail Marketing Analytics Practicals with R Code
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: person("Random", "Master", email = "jmpgg1011@gmail.com", role = c("aut", "cre"))
 Description: Ten practicals in retail marketing analytics, each with its aim,
     objectives, step-by-step R code and interpretation. Topics are data
