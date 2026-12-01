@@ -98,20 +98,21 @@ Step 12- Sample Size for 80% Power
     )
 Interpretation:  The required sample size is n = 1.81 per group, which is rounded up to 2 customers per group.
 Result Interpretation Table
-[TBL] Measure | Result
-[TBL] Control group mean | Rs. 503.0
-[TBL] Treatment group mean | Rs. 606.5
-[TBL] Difference in means | Rs. 103.5
-[TBL] Control SD | 20.30
-[TBL] Treatment SD | 22.24
-[TBL] t-statistic | 10.868
-[TBL] Degrees of freedom | 18
-[TBL] p-value | 1.222e-09
-[TBL] Significance level | 0.05
-[TBL] Decision | Reject H0
-[TBL] Cohen's d | 4.86 (very large effect)
-[TBL] Statistical power | ≈ 1.00 (100%)
-[TBL] Sample size for 80% power | 1.81 → 2 per group
+  Measure                   | Result
+  --------------------------+-------------------------
+  Control group mean        | Rs. 503.0
+  Treatment group mean      | Rs. 606.5
+  Difference in means       | Rs. 103.5
+  Control SD                | 20.30
+  Treatment SD              | 22.24
+  t-statistic               | 10.868
+  Degrees of freedom        | 18
+  p-value                   | 1.222e-09
+  Significance level        | 0.05
+  Decision                  | Reject H0
+  Cohen's d                 | 4.86 (very large effect)
+  Statistical power         | ≈ 1.00 (100%)
+  Sample size for 80% power | 1.81 → 2 per group
 Final Statistical Conclusion
 At the 5% significance level, the p-value obtained from the independent-samples t-test is 1.222e-09.
 Part B: Exercise Case Studies
