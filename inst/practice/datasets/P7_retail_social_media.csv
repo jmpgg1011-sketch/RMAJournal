@@ -1,0 +1,261 @@
+"Post_ID","Platform","Product_Category","Comment","Likes","Shares","Comments_Count"
+"SM001","Instagram","Fashion","Is this available in blue",107,32,13
+"SM002","Instagram","Electronics","Excellent customer service",124,27,21
+"SM003","Facebook","Beauty","Worst customer support",86,34,11
+"SM004","Instagram","Beauty","Product arrived damaged",127,25,16
+"SM005","Instagram","Beauty","Amazing discount, very happy",113,22,16
+"SM006","Instagram","Home","Love the new collection",116,28,13
+"SM007","Facebook","Beauty","Ordered yesterday",78,37,9
+"SM008","Facebook","Home","When is the next sale",92,34,8
+"SM009","Instagram","Fashion","Beautiful design, highly recommend",132,22,11
+"SM010","Facebook","Beauty","Amazing discount, very happy",81,31,13
+"SM011","Instagram","Home","Product arrived damaged",140,22,17
+"SM012","Instagram","Home","Poor quality, very disappointed",122,31,19
+"SM013","Facebook","Fashion","Great quality and fast delivery",75,26,7
+"SM014","Instagram","Beauty","Is this available in blue",108,23,19
+"SM015","X","Home","Excellent customer service",64,26,12
+"SM016","X","Fashion","Worst customer support",47,28,11
+"SM017","Instagram","Fashion","Is this available in blue",142,18,6
+"SM018","Facebook","Electronics","Bad experience with refund",87,35,10
+"SM019","X","Beauty","Great quality and fast delivery",55,17,10
+"SM020","Facebook","Electronics","Ordered yesterday",85,35,10
+"SM021","X","Fashion","Ordered yesterday",59,25,3
+"SM022","X","Beauty","Checking the size chart",63,19,8
+"SM023","Facebook","Fashion","Love the new collection",106,32,8
+"SM024","Instagram","Electronics","Bad experience with refund",135,15,19
+"SM025","Instagram","Home","Beautiful design, highly recommend",130,32,18
+"SM026","Instagram","Fashion","Beautiful design, highly recommend",117,20,20
+"SM027","Facebook","Electronics","Amazing discount, very happy",72,25,12
+"SM028","Facebook","Fashion","Excellent customer service",81,22,13
+"SM029","Instagram","Beauty","Great quality and fast delivery",111,29,14
+"SM030","Facebook","Beauty","Excellent customer service",65,34,14
+"SM031","Instagram","Fashion","Love the new collection",130,37,12
+"SM032","Facebook","Beauty","When is the next sale",78,34,8
+"SM033","Instagram","Beauty","Amazing discount, very happy",123,29,12
+"SM034","X","Home","When is the next sale",65,16,9
+"SM035","Instagram","Home","Amazing discount, very happy",131,18,15
+"SM036","X","Fashion","Love the new collection",56,21,4
+"SM037","Instagram","Home","Is this available in blue",116,18,17
+"SM038","Instagram","Electronics","Great quality and fast delivery",131,20,18
+"SM039","X","Beauty","Love the new collection",66,28,9
+"SM040","Facebook","Beauty","Bad experience with refund",86,29,16
+"SM041","Facebook","Home","Product arrived damaged",84,34,12
+"SM042","Facebook","Electronics","Amazing discount, very happy",76,29,11
+"SM043","Instagram","Beauty","Product arrived damaged",121,26,11
+"SM044","Instagram","Fashion","Love the new collection",116,28,18
+"SM045","Facebook","Beauty","When is the next sale",75,35,12
+"SM046","Facebook","Beauty","Ordered yesterday",88,27,17
+"SM047","X","Home","Product arrived damaged",82,16,12
+"SM048","X","Beauty","Is this available in blue",56,14,11
+"SM049","X","Fashion","Worst customer support",65,13,10
+"SM050","Facebook","Beauty","Great quality and fast delivery",84,32,13
+"SM051","Instagram","Fashion","Great quality and fast delivery",135,22,18
+"SM052","Instagram","Beauty","Excellent customer service",121,20,14
+"SM053","Instagram","Electronics","Poor quality, very disappointed",138,18,19
+"SM054","X","Fashion","Amazing discount, very happy",46,15,9
+"SM055","Instagram","Beauty","Is this available in blue",127,28,11
+"SM056","X","Home","Product arrived damaged",67,18,12
+"SM057","Instagram","Home","Checking the size chart",134,23,12
+"SM058","Facebook","Home","Ordered yesterday",90,30,14
+"SM059","X","Home","Bad experience with refund",62,14,3
+"SM060","Instagram","Home","Bad experience with refund",132,21,10
+"SM061","Instagram","Electronics","Love the new collection",118,27,16
+"SM062","X","Electronics","Great quality and fast delivery",56,18,7
+"SM063","Instagram","Home","Delivery was late and slow",119,20,18
+"SM064","X","Beauty","Great quality and fast delivery",57,19,13
+"SM065","Instagram","Beauty","Product arrived damaged",130,22,13
+"SM066","Instagram","Home","Poor quality, very disappointed",126,20,11
+"SM067","Instagram","Beauty","Beautiful design, highly recommend",122,19,16
+"SM068","Instagram","Home","Delivery was late and slow",122,29,19
+"SM069","X","Beauty","When is the next sale",65,20,13
+"SM070","X","Home","Bad experience with refund",57,19,10
+"SM071","X","Home","Is this available in blue",44,25,2
+"SM072","Instagram","Electronics","Checking the size chart",117,28,13
+"SM073","Instagram","Beauty","Excellent customer service",123,29,18
+"SM074","Instagram","Fashion","Excellent customer service",128,25,8
+"SM075","Instagram","Electronics","Excellent customer service",124,29,13
+"SM076","Facebook","Fashion","Amazing discount, very happy",93,29,5
+"SM077","Instagram","Beauty","Amazing discount, very happy",115,19,18
+"SM078","Facebook","Home","Great quality and fast delivery",86,30,16
+"SM079","Facebook","Fashion","Love the new collection",99,22,9
+"SM080","X","Fashion","When is the next sale",75,16,6
+"SM081","X","Beauty","Delivery was late and slow",60,21,12
+"SM082","X","Home","Love the new collection",75,16,10
+"SM083","Facebook","Beauty","Product arrived damaged",70,33,12
+"SM084","X","Home","Product arrived damaged",51,13,13
+"SM085","Facebook","Electronics","Excellent customer service",76,26,14
+"SM086","Instagram","Electronics","Excellent customer service",117,24,20
+"SM087","X","Fashion","Beautiful design, highly recommend",67,16,6
+"SM088","X","Home","Product arrived damaged",67,14,12
+"SM089","Instagram","Beauty","Great quality and fast delivery",137,18,6
+"SM090","Facebook","Fashion","Delivery was late and slow",76,28,11
+"SM091","Facebook","Beauty","Love the new collection",86,32,13
+"SM092","Instagram","Fashion","Amazing discount, very happy",120,32,8
+"SM093","Instagram","Fashion","When is the next sale",121,23,13
+"SM094","Instagram","Home","Amazing discount, very happy",132,28,16
+"SM095","Instagram","Home","Great quality and fast delivery",123,26,15
+"SM096","Instagram","Home","Beautiful design, highly recommend",114,24,12
+"SM097","Facebook","Fashion","Great quality and fast delivery",70,24,9
+"SM098","Instagram","Home","Worst customer support",98,21,19
+"SM099","Instagram","Electronics","Ordered yesterday",132,27,16
+"SM100","X","Electronics","Love the new collection",55,17,9
+"SM101","Instagram","Electronics","Beautiful design, highly recommend",124,19,16
+"SM102","Instagram","Electronics","When is the next sale",129,37,15
+"SM103","X","Fashion","Excellent customer service",64,21,6
+"SM104","Facebook","Electronics","Excellent customer service",59,31,11
+"SM105","X","Home","Excellent customer service",56,16,13
+"SM106","Instagram","Electronics","Ordered yesterday",128,28,17
+"SM107","X","Electronics","Bad experience with refund",54,21,8
+"SM108","Facebook","Beauty","Great quality and fast delivery",98,29,13
+"SM109","Instagram","Electronics","Beautiful design, highly recommend",121,25,17
+"SM110","Facebook","Beauty","Poor quality, very disappointed",74,27,15
+"SM111","Facebook","Fashion","When is the next sale",74,33,13
+"SM112","Instagram","Electronics","Excellent customer service",123,19,13
+"SM113","Instagram","Electronics","Worst customer support",119,20,14
+"SM114","Facebook","Home","Ordered yesterday",84,29,13
+"SM115","X","Electronics","Love the new collection",69,21,6
+"SM116","X","Beauty","Worst customer support",52,26,8
+"SM117","X","Electronics","Product arrived damaged",80,25,8
+"SM118","X","Fashion","Bad experience with refund",56,23,7
+"SM119","X","Electronics","Is this available in blue",58,26,11
+"SM120","Facebook","Home","Checking the size chart",92,32,17
+"SM121","X","Electronics","Love the new collection",65,22,8
+"SM122","Instagram","Beauty","Is this available in blue",113,16,10
+"SM123","Facebook","Electronics","Excellent customer service",91,36,13
+"SM124","Instagram","Fashion","Excellent customer service",106,21,14
+"SM125","Facebook","Home","Excellent customer service",85,27,9
+"SM126","Facebook","Home","Delivery was late and slow",65,27,13
+"SM127","Instagram","Home","Great quality and fast delivery",119,28,14
+"SM128","Facebook","Home","Delivery was late and slow",78,34,10
+"SM129","Instagram","Electronics","Beautiful design, highly recommend",119,23,11
+"SM130","Facebook","Home","Product arrived damaged",76,35,20
+"SM131","Instagram","Beauty","Ordered yesterday",119,23,15
+"SM132","X","Fashion","Great quality and fast delivery",55,29,8
+"SM133","Instagram","Fashion","Excellent customer service",93,27,16
+"SM134","Facebook","Beauty","Love the new collection",64,28,11
+"SM135","Facebook","Beauty","Checking the size chart",85,26,12
+"SM136","Facebook","Home","Worst customer support",75,37,13
+"SM137","Instagram","Electronics","Worst customer support",125,23,15
+"SM138","X","Electronics","Great quality and fast delivery",68,14,11
+"SM139","Instagram","Home","Worst customer support",123,25,11
+"SM140","Instagram","Fashion","Is this available in blue",144,24,17
+"SM141","Facebook","Fashion","Ordered yesterday",83,43,7
+"SM142","X","Home","Great quality and fast delivery",57,15,11
+"SM143","X","Home","Bad experience with refund",76,19,8
+"SM144","X","Beauty","Great quality and fast delivery",50,13,7
+"SM145","Facebook","Home","Amazing discount, very happy",86,29,12
+"SM146","Instagram","Home","Amazing discount, very happy",139,22,12
+"SM147","Facebook","Home","When is the next sale",83,35,11
+"SM148","Instagram","Fashion","Great quality and fast delivery",133,26,13
+"SM149","Instagram","Beauty","Excellent customer service",128,31,13
+"SM150","Instagram","Home","When is the next sale",102,17,11
+"SM151","X","Electronics","Bad experience with refund",54,17,7
+"SM152","X","Fashion","Excellent customer service",73,11,14
+"SM153","Facebook","Home","Bad experience with refund",96,26,18
+"SM154","Facebook","Beauty","Great quality and fast delivery",100,29,14
+"SM155","Facebook","Beauty","Amazing discount, very happy",64,28,10
+"SM156","Instagram","Home","Bad experience with refund",115,15,16
+"SM157","X","Fashion","When is the next sale",54,20,12
+"SM158","Facebook","Fashion","Love the new collection",74,29,8
+"SM159","X","Electronics","Beautiful design, highly recommend",70,21,6
+"SM160","X","Electronics","Checking the size chart",65,18,7
+"SM161","Instagram","Fashion","Poor quality, very disappointed",98,16,17
+"SM162","X","Fashion","Beautiful design, highly recommend",63,16,4
+"SM163","Instagram","Electronics","Beautiful design, highly recommend",113,28,8
+"SM164","Instagram","Fashion","Product arrived damaged",145,20,8
+"SM165","Facebook","Home","Delivery was late and slow",74,30,13
+"SM166","Facebook","Beauty","Beautiful design, highly recommend",94,30,15
+"SM167","Instagram","Home","Delivery was late and slow",117,21,14
+"SM168","Instagram","Home","Love the new collection",122,25,23
+"SM169","Instagram","Fashion","Worst customer support",137,32,9
+"SM170","X","Home","Bad experience with refund",47,11,14
+"SM171","Facebook","Beauty","Beautiful design, highly recommend",83,41,14
+"SM172","Facebook","Home","Poor quality, very disappointed",80,36,13
+"SM173","Instagram","Fashion","Beautiful design, highly recommend",108,28,13
+"SM174","Facebook","Fashion","Great quality and fast delivery",86,29,9
+"SM175","X","Electronics","Checking the size chart",74,22,4
+"SM176","Instagram","Electronics","Excellent customer service",123,27,13
+"SM177","X","Fashion","Great quality and fast delivery",57,17,6
+"SM178","Facebook","Fashion","Is this available in blue",63,22,14
+"SM179","Instagram","Beauty","Checking the size chart",131,19,14
+"SM180","Facebook","Beauty","When is the next sale",76,31,8
+"SM181","Facebook","Home","Product arrived damaged",77,20,19
+"SM182","Facebook","Home","Great quality and fast delivery",67,26,10
+"SM183","X","Fashion","Great quality and fast delivery",58,15,12
+"SM184","Instagram","Electronics","Excellent customer service",111,23,9
+"SM185","Instagram","Electronics","Great quality and fast delivery",104,28,16
+"SM186","X","Beauty","Amazing discount, very happy",68,24,18
+"SM187","Facebook","Fashion","Love the new collection",60,36,15
+"SM188","Facebook","Fashion","Bad experience with refund",80,31,14
+"SM189","Facebook","Beauty","Great quality and fast delivery",78,29,2
+"SM190","Instagram","Home","Great quality and fast delivery",119,31,16
+"SM191","Facebook","Beauty","When is the next sale",75,38,10
+"SM192","Facebook","Beauty","Amazing discount, very happy",87,34,10
+"SM193","Instagram","Beauty","Ordered yesterday",120,22,7
+"SM194","Facebook","Home","Excellent customer service",65,25,9
+"SM195","Facebook","Fashion","Great quality and fast delivery",84,37,13
+"SM196","Instagram","Fashion","Ordered yesterday",129,20,16
+"SM197","X","Electronics","Love the new collection",63,16,8
+"SM198","Instagram","Fashion","Amazing discount, very happy",118,24,13
+"SM199","Instagram","Home","Product arrived damaged",130,27,14
+"SM200","X","Electronics","Excellent customer service",60,22,9
+"SM201","Instagram","Electronics","Love the new collection",122,16,13
+"SM202","X","Electronics","Beautiful design, highly recommend",54,16,6
+"SM203","Facebook","Home","Beautiful design, highly recommend",86,40,8
+"SM204","Instagram","Beauty","Love the new collection",134,31,16
+"SM205","X","Fashion","Worst customer support",64,21,8
+"SM206","Instagram","Fashion","Great quality and fast delivery",116,27,13
+"SM207","Facebook","Home","Amazing discount, very happy",71,28,13
+"SM208","X","Beauty","Worst customer support",71,17,12
+"SM209","Facebook","Beauty","Beautiful design, highly recommend",81,33,10
+"SM210","X","Electronics","Delivery was late and slow",57,17,15
+"SM211","X","Electronics","Checking the size chart",53,18,9
+"SM212","Facebook","Electronics","Delivery was late and slow",92,30,10
+"SM213","Facebook","Electronics","When is the next sale",93,34,15
+"SM214","Instagram","Electronics","Is this available in blue",123,30,16
+"SM215","Instagram","Fashion","Excellent customer service",109,34,17
+"SM216","Instagram","Fashion","Great quality and fast delivery",101,27,13
+"SM217","X","Beauty","Product arrived damaged",66,14,9
+"SM218","Facebook","Electronics","Worst customer support",77,27,14
+"SM219","Instagram","Beauty","When is the next sale",114,33,20
+"SM220","X","Home","Beautiful design, highly recommend",57,14,2
+"SM221","Instagram","Beauty","Beautiful design, highly recommend",119,29,24
+"SM222","Facebook","Home","Ordered yesterday",60,32,17
+"SM223","X","Beauty","Amazing discount, very happy",62,18,9
+"SM224","X","Fashion","Poor quality, very disappointed",60,14,9
+"SM225","Facebook","Beauty","When is the next sale",81,31,10
+"SM226","Instagram","Fashion","Amazing discount, very happy",114,22,17
+"SM227","Facebook","Home","Great quality and fast delivery",85,33,19
+"SM228","Instagram","Electronics","Ordered yesterday",130,33,18
+"SM229","Instagram","Beauty","Worst customer support",109,17,18
+"SM230","X","Home","Amazing discount, very happy",65,13,8
+"SM231","X","Home","Delivery was late and slow",53,20,10
+"SM232","Instagram","Home","Product arrived damaged",111,18,13
+"SM233","X","Beauty","Great quality and fast delivery",44,12,12
+"SM234","Facebook","Home","Amazing discount, very happy",79,29,10
+"SM235","X","Fashion","Excellent customer service",59,18,16
+"SM236","Facebook","Home","Excellent customer service",83,31,5
+"SM237","Facebook","Fashion","When is the next sale",77,39,14
+"SM238","Facebook","Home","Great quality and fast delivery",86,28,10
+"SM239","Instagram","Home","Bad experience with refund",126,31,9
+"SM240","X","Home","Excellent customer service",57,23,8
+"SM241","Instagram","Fashion","Amazing discount, very happy",131,24,19
+"SM242","Facebook","Fashion","Amazing discount, very happy",79,28,17
+"SM243","Instagram","Fashion","Love the new collection",114,24,14
+"SM244","Instagram","Beauty","Product arrived damaged",121,22,21
+"SM245","Facebook","Electronics","Is this available in blue",85,29,20
+"SM246","X","Fashion","Love the new collection",50,19,10
+"SM247","X","Fashion","Great quality and fast delivery",68,16,1
+"SM248","Instagram","Home","Excellent customer service",116,25,20
+"SM249","Instagram","Fashion","Great quality and fast delivery",123,26,6
+"SM250","X","Home","Beautiful design, highly recommend",48,21,5
+"SM251","Instagram","Beauty","Checking the size chart",124,27,16
+"SM252","Instagram","Electronics","Great quality and fast delivery",131,28,11
+"SM253","Instagram","Beauty","Beautiful design, highly recommend",126,23,13
+"SM254","X","Electronics","Delivery was late and slow",56,16,12
+"SM255","X","Beauty","Poor quality, very disappointed",60,20,10
+"SM256","Facebook","Home","Love the new collection",85,33,8
+"SM257","X","Home","Great quality and fast delivery",50,15,7
+"SM258","X","Fashion","Beautiful design, highly recommend",56,9,6
+"SM259","Instagram","Fashion","Excellent customer service",114,32,14
+"SM260","Facebook","Fashion","Worst customer support",72,38,14

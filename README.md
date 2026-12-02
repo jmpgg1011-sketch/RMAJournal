@@ -51,4 +51,23 @@ setwd(exam_data())          # go to the exam datasets, then run the code
 
 Direct PDF link: [RMA_Practical_Exam_EASY.pdf](inst/exam/RMA_Practical_Exam_EASY.pdf)
 
+## 49 practice questions (solved, easy code)
+
+```r
+practice_pdf()                  # PDF: code, output and answer for all 49 questions
+practice_doc()                  # same in Word (.docx)
+practice_code()                 # list all 49 questions
+practice_code(16)               # R code of Q16 (t-test)
+practice_code(16, save = ".")   # save it as an .R file
+setwd(practice_data())          # go to the practice datasets, then run the code
+```
+
+Direct links: [PDF](inst/practice/RMA_49_Practice_Questions_Solved.pdf) · [Word](inst/practice/RMA_49_Practice_Questions_Solved.docx) · [R code](inst/practice/R_code)
+
+## Get every file at once
+
+```r
+get_all("RMA_files")   # copies practicals, exam guide, practice PDF/Word, R code and datasets to one folder
+```
+
 The practical scripts use packages such as ggplot2, dplyr, readxl, caret, arules and recommenderlab. Each script installs what it needs at the top.
